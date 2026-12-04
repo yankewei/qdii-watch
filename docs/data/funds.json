@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-03T09:50:58.787Z",
+  "updatedAt": "2026-12-04T07:33:03.788Z",
   "fundCount": 17,
   "funds": [
+    {
+      "code": "270042",
+      "name": "广发纳指100ETF联接(QDII)A",
+      "company": "广发基金",
+      "status": "limited",
+      "statusText": "限大额",
+      "limitAmount": 5,
+      "rawStatus": "限大额",
+      "weeklyReturn": 5.11,
+      "monthlyReturn": -2.32,
+      "yearlyReturn": 0.19
+    },
     {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
@@ -10,9 +22,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.8,
-      "monthlyReturn": -3.58,
-      "yearlyReturn": 0.62
+      "weeklyReturn": 4.94,
+      "monthlyReturn": -2.74,
+      "yearlyReturn": -0.76
     },
     {
       "code": "019524",
@@ -22,9 +34,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.68,
-      "monthlyReturn": -2.74,
-      "yearlyReturn": 2.74
+      "weeklyReturn": 4.8,
+      "monthlyReturn": -1.96,
+      "yearlyReturn": 1.36
     },
     {
       "code": "019441",
@@ -34,9 +46,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.64,
-      "monthlyReturn": -2.96,
-      "yearlyReturn": 3.24
+      "weeklyReturn": 4.76,
+      "monthlyReturn": -2.17,
+      "yearlyReturn": 1.86
     },
     {
       "code": "016452",
@@ -46,9 +58,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.7,
-      "monthlyReturn": -2.96,
-      "yearlyReturn": 2.52
+      "weeklyReturn": 4.83,
+      "monthlyReturn": -2.16,
+      "yearlyReturn": 1.14
     },
     {
       "code": "539001",
@@ -58,9 +70,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.56,
-      "monthlyReturn": -2.81,
-      "yearlyReturn": 2.42
+      "weeklyReturn": 4.65,
+      "monthlyReturn": -2.07,
+      "yearlyReturn": 1.08
     },
     {
       "code": "019172",
@@ -70,9 +82,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.49,
-      "monthlyReturn": -2.94,
-      "yearlyReturn": 3.19
+      "weeklyReturn": 4.62,
+      "monthlyReturn": -2.15,
+      "yearlyReturn": 1.94
     },
     {
       "code": "019736",
@@ -82,21 +94,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 4.63,
-      "monthlyReturn": -2.96,
-      "yearlyReturn": 2.21
-    },
-    {
-      "code": "270042",
-      "name": "广发纳指100ETF联接(QDII)A",
-      "company": "广发基金",
-      "status": "suspended",
-      "statusText": "暂停申购",
-      "limitAmount": null,
-      "rawStatus": "暂停申购",
-      "weeklyReturn": 4.98,
-      "monthlyReturn": -3.17,
-      "yearlyReturn": 1.62
+      "weeklyReturn": 4.77,
+      "monthlyReturn": -2.18,
+      "yearlyReturn": 0.84
     },
     {
       "code": "040046",
@@ -106,9 +106,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 4.91,
-      "monthlyReturn": -3.18,
-      "yearlyReturn": 1.92
+      "weeklyReturn": 5.04,
+      "monthlyReturn": -2.34,
+      "yearlyReturn": 0.5
     },
     {
       "code": "018043",
@@ -118,9 +118,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 4.67,
-      "monthlyReturn": -2.96,
-      "yearlyReturn": 2.66
+      "weeklyReturn": 4.8,
+      "monthlyReturn": -2.17,
+      "yearlyReturn": 1.28
     },
     {
       "code": "016532",
@@ -142,9 +142,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 4.89,
-      "monthlyReturn": -3.29,
-      "yearlyReturn": 2.75
+      "weeklyReturn": 5.05,
+      "monthlyReturn": -2.43,
+      "yearlyReturn": 1.31
     },
     {
       "code": "019547",
@@ -154,9 +154,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 4.66,
-      "monthlyReturn": -2.77,
-      "yearlyReturn": 3.36
+      "weeklyReturn": 4.79,
+      "monthlyReturn": -2.01,
+      "yearlyReturn": 1.99
     },
     {
       "code": "016055",
@@ -190,9 +190,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 4.73,
-      "monthlyReturn": -2.74,
-      "yearlyReturn": 1.2
+      "weeklyReturn": 4.87,
+      "monthlyReturn": -1.96,
+      "yearlyReturn": -0.15
     },
     {
       "code": "015299",
