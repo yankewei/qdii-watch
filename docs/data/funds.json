@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:45:04.821Z",
+  "updatedAt": "2026-12-07T14:43:45.292Z",
   "fundCount": 17,
   "funds": [
     {
@@ -10,9 +10,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.99,
-      "monthlyReturn": -2.15,
-      "yearlyReturn": 0.9
+      "weeklyReturn": 0.66,
+      "monthlyReturn": -5.58,
+      "yearlyReturn": -1.6
     },
     {
       "code": "000834",
@@ -22,9 +22,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.73,
-      "monthlyReturn": -2.6,
-      "yearlyReturn": -0.16
+      "weeklyReturn": 0.43,
+      "monthlyReturn": -6.04,
+      "yearlyReturn": -2.65
     },
     {
       "code": "019524",
@@ -34,9 +34,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.65,
-      "monthlyReturn": -1.79,
-      "yearlyReturn": 2.05
+      "weeklyReturn": 0.58,
+      "monthlyReturn": -5.25,
+      "yearlyReturn": -0.35
     },
     {
       "code": "019441",
@@ -46,9 +46,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.6,
-      "monthlyReturn": -2.02,
-      "yearlyReturn": 2.54
+      "weeklyReturn": 0.59,
+      "monthlyReturn": -5.26,
+      "yearlyReturn": 0.16
     },
     {
       "code": "016452",
@@ -58,9 +58,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.67,
-      "monthlyReturn": -2.01,
-      "yearlyReturn": 1.82
+      "weeklyReturn": 0.6,
+      "monthlyReturn": -5.29,
+      "yearlyReturn": -0.57
     },
     {
       "code": "539001",
@@ -70,9 +70,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 3.74,
-      "monthlyReturn": -1.79,
-      "yearlyReturn": 1.9
+      "weeklyReturn": 0.62,
+      "monthlyReturn": -4.99,
+      "yearlyReturn": -0.45
     },
     {
       "code": "019172",
@@ -82,9 +82,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.43,
-      "monthlyReturn": -2.01,
-      "yearlyReturn": 2.62
+      "weeklyReturn": 0.58,
+      "monthlyReturn": -5.18,
+      "yearlyReturn": 0.3
     },
     {
       "code": "019736",
@@ -94,9 +94,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 5.61,
-      "monthlyReturn": -2.02,
-      "yearlyReturn": 1.51
+      "weeklyReturn": 0.61,
+      "monthlyReturn": -5.24,
+      "yearlyReturn": -0.83
     },
     {
       "code": "040046",
@@ -106,9 +106,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.94,
-      "monthlyReturn": -2.16,
-      "yearlyReturn": 1.21
+      "weeklyReturn": 0.61,
+      "monthlyReturn": -5.59,
+      "yearlyReturn": -1.28
     },
     {
       "code": "018043",
@@ -118,9 +118,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.64,
-      "monthlyReturn": -2.02,
-      "yearlyReturn": 1.96
+      "weeklyReturn": 0.59,
+      "monthlyReturn": -5.27,
+      "yearlyReturn": -0.42
     },
     {
       "code": "016532",
@@ -130,9 +130,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.68,
-      "monthlyReturn": -1.83,
-      "yearlyReturn": 3.23
+      "weeklyReturn": 0.65,
+      "monthlyReturn": -5.1,
+      "yearlyReturn": 0.83
     },
     {
       "code": "160213",
@@ -142,9 +142,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.95,
-      "monthlyReturn": -2.25,
-      "yearlyReturn": 2.03
+      "weeklyReturn": 0.6,
+      "monthlyReturn": -5.7,
+      "yearlyReturn": -0.52
     },
     {
       "code": "019547",
@@ -154,9 +154,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.69,
-      "monthlyReturn": -1.78,
-      "yearlyReturn": 2.72
+      "weeklyReturn": 0.67,
+      "monthlyReturn": -5.01,
+      "yearlyReturn": 0.34
     },
     {
       "code": "016055",
@@ -166,9 +166,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.62,
-      "monthlyReturn": -1.97,
-      "yearlyReturn": 3.07
+      "weeklyReturn": 0.58,
+      "monthlyReturn": -5.22,
+      "yearlyReturn": 0.67
     },
     {
       "code": "161130",
@@ -178,9 +178,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.77,
-      "monthlyReturn": -1.78,
-      "yearlyReturn": 2.78
+      "weeklyReturn": 0.66,
+      "monthlyReturn": -5.06,
+      "yearlyReturn": 0.38
     },
     {
       "code": "018966",
@@ -190,9 +190,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.69,
-      "monthlyReturn": -1.8,
-      "yearlyReturn": 0.51
+      "weeklyReturn": 0.66,
+      "monthlyReturn": -5.08,
+      "yearlyReturn": -1.84
     },
     {
       "code": "015299",
@@ -202,9 +202,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.73,
-      "monthlyReturn": -1.9,
-      "yearlyReturn": 2.67
+      "weeklyReturn": 0.92,
+      "monthlyReturn": -5.05,
+      "yearlyReturn": 0.36
     }
   ]
 }
