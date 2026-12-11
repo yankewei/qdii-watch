@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:15:35.343Z",
+  "updatedAt": "2026-12-11T09:59:13.541Z",
   "fundCount": 17,
   "funds": [
     {
@@ -130,9 +130,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -1.77,
-      "monthlyReturn": -3.54,
-      "yearlyReturn": 0.37
+      "weeklyReturn": -5.6,
+      "monthlyReturn": -5.99,
+      "yearlyReturn": -3.12
     },
     {
       "code": "160213",
@@ -178,9 +178,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -1.72,
-      "monthlyReturn": -3.48,
-      "yearlyReturn": -0.07
+      "weeklyReturn": -5.58,
+      "monthlyReturn": -5.94,
+      "yearlyReturn": -3.52
     },
     {
       "code": "018966",
@@ -202,9 +202,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -1.48,
-      "monthlyReturn": -3.38,
-      "yearlyReturn": -0.06
+      "weeklyReturn": -5.42,
+      "monthlyReturn": -5.84,
+      "yearlyReturn": -3.49
     }
   ]
 }
