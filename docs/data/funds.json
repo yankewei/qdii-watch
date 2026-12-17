@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:47:25.347Z",
+  "updatedAt": "2026-12-17T14:53:36.233Z",
   "fundCount": 17,
   "funds": [
     {
@@ -10,9 +10,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.6,
-      "monthlyReturn": -8.03,
-      "yearlyReturn": -3.81
+      "weeklyReturn": -2.29,
+      "monthlyReturn": -3.56,
+      "yearlyReturn": -2.05
     },
     {
       "code": "000834",
@@ -22,9 +22,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.6,
-      "monthlyReturn": -8.44,
-      "yearlyReturn": -4.89
+      "weeklyReturn": -2.3,
+      "monthlyReturn": -4,
+      "yearlyReturn": -3.17
     },
     {
       "code": "019524",
@@ -34,9 +34,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.43,
-      "monthlyReturn": -7.67,
-      "yearlyReturn": -2.49
+      "weeklyReturn": -2.16,
+      "monthlyReturn": -3.43,
+      "yearlyReturn": -0.78
     },
     {
       "code": "019441",
@@ -46,9 +46,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.39,
-      "monthlyReturn": -7.57,
-      "yearlyReturn": -1.96
+      "weeklyReturn": -2.12,
+      "monthlyReturn": -3.35,
+      "yearlyReturn": -0.26
     },
     {
       "code": "160213",
@@ -58,9 +58,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.63,
-      "monthlyReturn": -8.14,
-      "yearlyReturn": -2.83
+      "weeklyReturn": -2.34,
+      "monthlyReturn": -3.71,
+      "yearlyReturn": -1.06
     },
     {
       "code": "016452",
@@ -70,9 +70,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.41,
-      "monthlyReturn": -7.62,
-      "yearlyReturn": -2.66
+      "weeklyReturn": -2.13,
+      "monthlyReturn": -3.34,
+      "yearlyReturn": -0.95
     },
     {
       "code": "539001",
@@ -82,21 +82,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.45,
-      "monthlyReturn": -7.48,
-      "yearlyReturn": -2.74
-    },
-    {
-      "code": "019172",
-      "name": "摩根纳斯达克100指数(QDII)A",
-      "company": "摩根基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 10,
-      "rawStatus": "限大额",
-      "weeklyReturn": -3.24,
-      "monthlyReturn": -7.34,
-      "yearlyReturn": -2.37
+      "weeklyReturn": -2.15,
+      "monthlyReturn": -3.3,
+      "yearlyReturn": -1.05
     },
     {
       "code": "019736",
@@ -106,9 +94,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": -3.37,
-      "monthlyReturn": -7.54,
-      "yearlyReturn": -2.87
+      "weeklyReturn": -2.13,
+      "monthlyReturn": -3.35,
+      "yearlyReturn": -1.23
     },
     {
       "code": "040046",
@@ -118,9 +106,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.56,
-      "monthlyReturn": -8,
-      "yearlyReturn": -3.46
+      "weeklyReturn": -2.25,
+      "monthlyReturn": -3.55,
+      "yearlyReturn": -1.68
     },
     {
       "code": "018043",
@@ -130,9 +118,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.41,
-      "monthlyReturn": -7.58,
-      "yearlyReturn": -2.53
+      "weeklyReturn": -2.15,
+      "monthlyReturn": -3.35,
+      "yearlyReturn": -0.84
     },
     {
       "code": "016532",
@@ -142,9 +130,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.42,
-      "monthlyReturn": -7.49,
-      "yearlyReturn": -1.31
+      "weeklyReturn": -2.16,
+      "monthlyReturn": -3.25,
+      "yearlyReturn": 0.43
     },
     {
       "code": "019547",
@@ -154,9 +142,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.38,
-      "monthlyReturn": -7.35,
-      "yearlyReturn": -1.82
+      "weeklyReturn": -2.11,
+      "monthlyReturn": -3.18,
+      "yearlyReturn": -0.12
     },
     {
       "code": "016055",
@@ -166,9 +154,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.38,
-      "monthlyReturn": -7.51,
-      "yearlyReturn": -1.43
+      "weeklyReturn": -2.11,
+      "monthlyReturn": -3.27,
+      "yearlyReturn": 0.29
     },
     {
       "code": "161130",
@@ -178,9 +166,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.4,
-      "monthlyReturn": -7.42,
-      "yearlyReturn": -1.7
+      "weeklyReturn": -2.14,
+      "monthlyReturn": -3.18,
+      "yearlyReturn": 0.02
     },
     {
       "code": "018966",
@@ -190,9 +178,21 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.4,
-      "monthlyReturn": -7.45,
-      "yearlyReturn": -4.13
+      "weeklyReturn": -2.13,
+      "monthlyReturn": -3.2,
+      "yearlyReturn": -2.45
+    },
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)A",
+      "company": "摩根基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": -2.06,
+      "monthlyReturn": -3.26,
+      "yearlyReturn": -0.75
     },
     {
       "code": "015299",
@@ -202,9 +202,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": -3.03,
-      "monthlyReturn": -7.01,
-      "yearlyReturn": -1.21
+      "weeklyReturn": -1.64,
+      "monthlyReturn": -2.57,
+      "yearlyReturn": 0.69
     }
   ]
 }
