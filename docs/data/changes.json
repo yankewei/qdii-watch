@@ -1,17 +1,3 @@
 {
-  "changes": [
-    {
-      "code": "019172",
-      "name": "摩根纳斯达克100指数(QDII)A",
-      "company": "摩根基金",
-      "old": {
-        "status": "limited",
-        "limitAmount": 10
-      },
-      "new": {
-        "status": "suspended",
-        "limitAmount": null
-      }
-    }
-  ]
+  "changes": []
 }
