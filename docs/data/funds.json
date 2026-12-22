@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:58:25.045Z",
+  "updatedAt": "2026-12-22T11:00:35.985Z",
   "fundCount": 17,
   "funds": [
     {
@@ -106,9 +106,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.72,
-      "monthlyReturn": 2.59,
-      "yearlyReturn": 4.73
+      "weeklyReturn": 7.63,
+      "monthlyReturn": 11.46,
+      "yearlyReturn": 3.83
     },
     {
       "code": "018043",
@@ -118,9 +118,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.37,
-      "monthlyReturn": 2.42,
-      "yearlyReturn": 5.23
+      "weeklyReturn": 7.32,
+      "monthlyReturn": 11,
+      "yearlyReturn": 4.5
     },
     {
       "code": "016532",
@@ -130,9 +130,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.44,
-      "monthlyReturn": 2.61,
-      "yearlyReturn": 6.67
+      "weeklyReturn": 7.18,
+      "monthlyReturn": 10.93,
+      "yearlyReturn": 5.73
     },
     {
       "code": "019547",
@@ -142,9 +142,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.4,
-      "monthlyReturn": 2.62,
-      "yearlyReturn": 6.03
+      "weeklyReturn": 7.37,
+      "monthlyReturn": 11.02,
+      "yearlyReturn": 5.32
     },
     {
       "code": "016055",
@@ -166,9 +166,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.44,
-      "monthlyReturn": 2.66,
-      "yearlyReturn": 6.21
+      "weeklyReturn": 7.19,
+      "monthlyReturn": 11.04,
+      "yearlyReturn": 5.28
     },
     {
       "code": "018966",
@@ -178,9 +178,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.51,
-      "monthlyReturn": 2.71,
-      "yearlyReturn": 3.66
+      "weeklyReturn": 7.33,
+      "monthlyReturn": 11.13,
+      "yearlyReturn": 2.82
     },
     {
       "code": "019172",
@@ -202,9 +202,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 5.84,
-      "monthlyReturn": 3.23,
-      "yearlyReturn": 6.79
+      "weeklyReturn": 7.44,
+      "monthlyReturn": 11.52,
+      "yearlyReturn": 5.82
     }
   ]
 }
