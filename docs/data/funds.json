@@ -1,102 +1,18 @@
 {
-  "updatedAt": "2026-12-24T05:30:52.244Z",
+  "updatedAt": "2026-12-24T15:27:17.527Z",
   "fundCount": 17,
   "funds": [
     {
       "code": "270042",
       "name": "广发纳指100ETF联接(QDII)A",
       "company": "广发基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 5,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.95,
-      "monthlyReturn": 9.81,
-      "yearlyReturn": 1.42
-    },
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "company": "大成基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 5,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.99,
-      "monthlyReturn": 9.43,
-      "yearlyReturn": 0.34
-    },
-    {
-      "code": "019524",
-      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
-      "company": "华泰柏瑞基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 5,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.7,
-      "monthlyReturn": 9.38,
-      "yearlyReturn": 2.71
-    },
-    {
-      "code": "019441",
-      "name": "万家纳斯达克100指数发起式(QDII)A",
-      "company": "万家基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 5,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.67,
-      "monthlyReturn": 9.38,
-      "yearlyReturn": 3.2
-    },
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100指数(QDII)",
-      "company": "国泰基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 10,
-      "rawStatus": "限大额",
-      "weeklyReturn": 7.12,
-      "monthlyReturn": 9.89,
-      "yearlyReturn": 2.56
-    },
-    {
-      "code": "016452",
-      "name": "南方纳斯达克100指数发起(QDII)A",
-      "company": "南方基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 10,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.59,
-      "monthlyReturn": 9.39,
-      "yearlyReturn": 2.33
-    },
-    {
-      "code": "539001",
-      "name": "建信纳斯达克100指数(QDII)A",
-      "company": "建信基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 10,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.81,
-      "monthlyReturn": 9.28,
-      "yearlyReturn": 2.52
-    },
-    {
-      "code": "019736",
-      "name": "宝盈纳斯达克100指数发起(QDII)A",
-      "company": "宝盈基金",
-      "status": "limited",
-      "statusText": "限大额",
-      "limitAmount": 10,
-      "rawStatus": "限大额",
-      "weeklyReturn": 6.75,
-      "monthlyReturn": 9.47,
-      "yearlyReturn": 2.32
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 6.15,
+      "monthlyReturn": 4.15,
+      "yearlyReturn": 2.17
     },
     {
       "code": "040046",
@@ -106,9 +22,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 7.12,
-      "monthlyReturn": 9.98,
-      "yearlyReturn": 1.98
+      "weeklyReturn": 6.29,
+      "monthlyReturn": 4.27,
+      "yearlyReturn": 2.81
     },
     {
       "code": "018043",
@@ -118,9 +34,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.78,
-      "monthlyReturn": 9.57,
-      "yearlyReturn": 2.69
+      "weeklyReturn": 6.03,
+      "monthlyReturn": 4.09,
+      "yearlyReturn": 3.5
     },
     {
       "code": "016532",
@@ -130,9 +46,45 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.72,
-      "monthlyReturn": 9.56,
-      "yearlyReturn": 3.97
+      "weeklyReturn": 6,
+      "monthlyReturn": 4.18,
+      "yearlyReturn": 4.85
+    },
+    {
+      "code": "000834",
+      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "company": "大成基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 6.19,
+      "monthlyReturn": 3.82,
+      "yearlyReturn": 1.07
+    },
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数(QDII)",
+      "company": "国泰基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 6.35,
+      "monthlyReturn": 4.17,
+      "yearlyReturn": 3.29
+    },
+    {
+      "code": "016452",
+      "name": "南方纳斯达克100指数发起(QDII)A",
+      "company": "南方基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 5.84,
+      "monthlyReturn": 3.96,
+      "yearlyReturn": 3.14
     },
     {
       "code": "019547",
@@ -142,9 +94,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 7.01,
-      "monthlyReturn": 9.77,
-      "yearlyReturn": 3.65
+      "weeklyReturn": 6.05,
+      "monthlyReturn": 4.28,
+      "yearlyReturn": 4.19
     },
     {
       "code": "016055",
@@ -154,9 +106,33 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.62,
-      "monthlyReturn": 9.45,
-      "yearlyReturn": 3.67
+      "weeklyReturn": 5.85,
+      "monthlyReturn": 4.04,
+      "yearlyReturn": 4.47
+    },
+    {
+      "code": "539001",
+      "name": "建信纳斯达克100指数(QDII)A",
+      "company": "建信基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 5.69,
+      "monthlyReturn": 3.69,
+      "yearlyReturn": 2.91
+    },
+    {
+      "code": "019524",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
+      "company": "华泰柏瑞基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 5.93,
+      "monthlyReturn": 3.96,
+      "yearlyReturn": 3.51
     },
     {
       "code": "161130",
@@ -166,9 +142,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.66,
-      "monthlyReturn": 9.61,
-      "yearlyReturn": 3.46
+      "weeklyReturn": 5.9,
+      "monthlyReturn": 4.17,
+      "yearlyReturn": 4.27
     },
     {
       "code": "018966",
@@ -178,9 +154,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.81,
-      "monthlyReturn": 9.71,
-      "yearlyReturn": 1.04
+      "weeklyReturn": 6.04,
+      "monthlyReturn": 4.25,
+      "yearlyReturn": 1.83
     },
     {
       "code": "019172",
@@ -190,9 +166,33 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.29,
-      "monthlyReturn": 8.97,
-      "yearlyReturn": 2.42
+      "weeklyReturn": 5.59,
+      "monthlyReturn": 3.75,
+      "yearlyReturn": 3.09
+    },
+    {
+      "code": "019736",
+      "name": "宝盈纳斯达克100指数发起(QDII)A",
+      "company": "宝盈基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 6.01,
+      "monthlyReturn": 4.09,
+      "yearlyReturn": 3.11
+    },
+    {
+      "code": "019441",
+      "name": "万家纳斯达克100指数发起式(QDII)A",
+      "company": "万家基金",
+      "status": "suspended",
+      "statusText": "暂停申购",
+      "limitAmount": null,
+      "rawStatus": "暂停申购",
+      "weeklyReturn": 5.9,
+      "monthlyReturn": 3.99,
+      "yearlyReturn": 4
     },
     {
       "code": "015299",
@@ -202,9 +202,9 @@
       "statusText": "暂停申购",
       "limitAmount": null,
       "rawStatus": "暂停申购",
-      "weeklyReturn": 6.81,
-      "monthlyReturn": 10.15,
-      "yearlyReturn": 4.12
+      "weeklyReturn": 5.77,
+      "monthlyReturn": 4.73,
+      "yearlyReturn": 4.9
     }
   ]
 }
