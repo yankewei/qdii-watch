@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:01:20.327Z",
+  "updatedAt": "2026-12-29T22:00:49.164Z",
   "fundCount": 17,
   "funds": [
     {
@@ -46,9 +46,9 @@
       "statusText": "限大额",
       "limitAmount": 5,
       "rawStatus": "限大额",
-      "weeklyReturn": 0.59,
-      "monthlyReturn": 7.05,
-      "yearlyReturn": 4.3
+      "weeklyReturn": -0.01,
+      "monthlyReturn": 4.25,
+      "yearlyReturn": 4.13
     },
     {
       "code": "160213",
@@ -94,9 +94,9 @@
       "statusText": "限大额",
       "limitAmount": 10,
       "rawStatus": "限大额",
-      "weeklyReturn": 0.53,
-      "monthlyReturn": 7.21,
-      "yearlyReturn": 3.41
+      "weeklyReturn": -0.01,
+      "monthlyReturn": 4.4,
+      "yearlyReturn": 3.25
     },
     {
       "code": "040046",
